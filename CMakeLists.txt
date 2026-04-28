@@ -1,0 +1,32 @@
+add_executable(
+    image_processor
+    image_processor.cpp
+    App.cpp
+    App.h
+    Bmp.cpp
+    Bmp.h
+    CropFilter.cpp
+    CropFilter.h
+    EdgeDetectionFilter.cpp
+    EdgeDetectionFilter.h
+    Filter.cpp
+    Filter.h
+    FilterFactory.cpp
+    FilterFactory.h
+    FilterPipeline.cpp
+    FilterPipeline.h
+    GaussianBlurFilter.cpp
+    GaussianBlurFilter.h
+    GrayscaleFilter.cpp
+    GrayscaleFilter.h
+    MatrixFilter.cpp
+    MatrixFilter.h
+    NegativeFilter.cpp
+    NegativeFilter.h
+    Parser.cpp
+    Parser.h
+    RioFilter.cpp
+    RioFilter.h
+    SharpeningFilter.cpp
+    SharpeningFilter.h
+)
